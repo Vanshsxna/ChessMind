@@ -4,7 +4,6 @@ A desktop chess game built in **Java 17 and JavaFX**. You play White, and the co
 
 Built as a Data Structures and Algorithms (DSA) internship project at Hindustan College of Science and Technology, Mathura (B.Tech CSE, 2026-2027).
 
-![ChessMind screenshot](docs/screenshot.png)
 
 ## Features
 
